@@ -20,6 +20,7 @@ client_scripts {
 }
 
 server_scripts{
+    'sv_lodlights.lua',
     'sv_MapDataHandler.lua',
     'server.js'
 }
